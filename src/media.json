@@ -1,0 +1,700 @@
+[
+  {
+    "id": 6,
+    "type": "photo",
+    "category": "Walls & interiors",
+    "src": "/media/photos/photo-06.jpg",
+    "title": "Walls & interiors"
+  },
+  {
+    "id": 7,
+    "type": "photo",
+    "category": "Walls & interiors",
+    "src": "/media/photos/photo-07.jpg",
+    "title": "Walls & interiors"
+  },
+  {
+    "id": 8,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-08.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 9,
+    "type": "photo",
+    "category": "Walls & interiors",
+    "src": "/media/photos/photo-09.jpg",
+    "title": "Walls & interiors"
+  },
+  {
+    "id": 10,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-10.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 11,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-11.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 12,
+    "type": "photo",
+    "category": "Walls & interiors",
+    "src": "/media/photos/photo-12.jpg",
+    "title": "Walls & interiors"
+  },
+  {
+    "id": 13,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-13.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 14,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-14.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 15,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-15.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 16,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-16.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 17,
+    "type": "photo",
+    "category": "PVC & panels",
+    "src": "/media/photos/photo-17.jpg",
+    "title": "PVC & panels"
+  },
+  {
+    "id": 19,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-19.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 20,
+    "type": "photo",
+    "category": "PVC & panels",
+    "src": "/media/photos/photo-20.jpg",
+    "title": "PVC & panels"
+  },
+  {
+    "id": 21,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-21.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 22,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-22.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 23,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-23.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 24,
+    "type": "photo",
+    "category": "PVC & panels",
+    "src": "/media/photos/photo-24.jpg",
+    "title": "PVC & panels"
+  },
+  {
+    "id": 25,
+    "type": "photo",
+    "category": "Walls & interiors",
+    "src": "/media/photos/photo-25.jpg",
+    "title": "Walls & interiors"
+  },
+  {
+    "id": 26,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-26.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 27,
+    "type": "photo",
+    "category": "Walls & interiors",
+    "src": "/media/photos/photo-27.jpg",
+    "title": "Walls & interiors"
+  },
+  {
+    "id": 28,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-28.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 29,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-29.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 30,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-30.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 31,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-31.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 32,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-32.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 33,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-33.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 34,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-34.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 35,
+    "type": "photo",
+    "category": "Walls & interiors",
+    "src": "/media/photos/photo-35.jpg",
+    "title": "Walls & interiors"
+  },
+  {
+    "id": 36,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-36.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 37,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-37.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 38,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-38.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 39,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-39.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 40,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-40.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 41,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-41.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 42,
+    "type": "photo",
+    "category": "PVC & panels",
+    "src": "/media/photos/photo-42.jpg",
+    "title": "PVC & panels"
+  },
+  {
+    "id": 43,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-43.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 44,
+    "type": "photo",
+    "category": "PVC & panels",
+    "src": "/media/photos/photo-44.jpg",
+    "title": "PVC & panels"
+  },
+  {
+    "id": 45,
+    "type": "photo",
+    "category": "PVC & panels",
+    "src": "/media/photos/photo-45.jpg",
+    "title": "PVC & panels"
+  },
+  {
+    "id": 46,
+    "type": "photo",
+    "category": "PVC & panels",
+    "src": "/media/photos/photo-46.jpg",
+    "title": "PVC & panels"
+  },
+  {
+    "id": 47,
+    "type": "photo",
+    "category": "PVC & panels",
+    "src": "/media/photos/photo-47.jpg",
+    "title": "PVC & panels"
+  },
+  {
+    "id": 49,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-49.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 50,
+    "type": "photo",
+    "category": "PVC & panels",
+    "src": "/media/photos/photo-50.jpg",
+    "title": "PVC & panels"
+  },
+  {
+    "id": 51,
+    "type": "photo",
+    "category": "PVC & panels",
+    "src": "/media/photos/photo-51.jpg",
+    "title": "PVC & panels"
+  },
+  {
+    "id": 52,
+    "type": "photo",
+    "category": "PVC & panels",
+    "src": "/media/photos/photo-52.jpg",
+    "title": "PVC & panels"
+  },
+  {
+    "id": 53,
+    "type": "photo",
+    "category": "PVC & panels",
+    "src": "/media/photos/photo-53.jpg",
+    "title": "PVC & panels"
+  },
+  {
+    "id": 54,
+    "type": "photo",
+    "category": "PVC & panels",
+    "src": "/media/photos/photo-54.jpg",
+    "title": "PVC & panels"
+  },
+  {
+    "id": 55,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-55.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 56,
+    "type": "photo",
+    "category": "PVC & panels",
+    "src": "/media/photos/photo-56.jpg",
+    "title": "PVC & panels"
+  },
+  {
+    "id": 57,
+    "type": "photo",
+    "category": "PVC & panels",
+    "src": "/media/photos/photo-57.jpg",
+    "title": "PVC & panels"
+  },
+  {
+    "id": 58,
+    "type": "photo",
+    "category": "PVC & panels",
+    "src": "/media/photos/photo-58.jpg",
+    "title": "PVC & panels"
+  },
+  {
+    "id": 60,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-60.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 61,
+    "type": "photo",
+    "category": "PVC & panels",
+    "src": "/media/photos/photo-61.jpg",
+    "title": "PVC & panels"
+  },
+  {
+    "id": 62,
+    "type": "photo",
+    "category": "PVC & panels",
+    "src": "/media/photos/photo-62.jpg",
+    "title": "PVC & panels"
+  },
+  {
+    "id": 63,
+    "type": "photo",
+    "category": "PVC & panels",
+    "src": "/media/photos/photo-63.jpg",
+    "title": "PVC & panels"
+  },
+  {
+    "id": 64,
+    "type": "photo",
+    "category": "PVC & panels",
+    "src": "/media/photos/photo-64.jpg",
+    "title": "PVC & panels"
+  },
+  {
+    "id": 65,
+    "type": "photo",
+    "category": "Walls & interiors",
+    "src": "/media/photos/photo-65.jpg",
+    "title": "Walls & interiors"
+  },
+  {
+    "id": 66,
+    "type": "photo",
+    "category": "Walls & interiors",
+    "src": "/media/photos/photo-66.jpg",
+    "title": "Walls & interiors"
+  },
+  {
+    "id": 67,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-67.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 68,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-68.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 69,
+    "type": "photo",
+    "category": "Walls & interiors",
+    "src": "/media/photos/photo-69.jpg",
+    "title": "Walls & interiors"
+  },
+  {
+    "id": 70,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-70.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 71,
+    "type": "photo",
+    "category": "Walls & interiors",
+    "src": "/media/photos/photo-71.jpg",
+    "title": "Walls & interiors"
+  },
+  {
+    "id": 72,
+    "type": "photo",
+    "category": "Walls & interiors",
+    "src": "/media/photos/photo-72.jpg",
+    "title": "Walls & interiors"
+  },
+  {
+    "id": 73,
+    "type": "photo",
+    "category": "Walls & interiors",
+    "src": "/media/photos/photo-73.jpg",
+    "title": "Walls & interiors"
+  },
+  {
+    "id": 74,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-74.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 75,
+    "type": "photo",
+    "category": "Walls & interiors",
+    "src": "/media/photos/photo-75.jpg",
+    "title": "Walls & interiors"
+  },
+  {
+    "id": 76,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-76.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 77,
+    "type": "photo",
+    "category": "Walls & interiors",
+    "src": "/media/photos/photo-77.jpg",
+    "title": "Walls & interiors"
+  },
+  {
+    "id": 78,
+    "type": "photo",
+    "category": "Walls & interiors",
+    "src": "/media/photos/photo-78.jpg",
+    "title": "Walls & interiors"
+  },
+  {
+    "id": 79,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-79.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 80,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-80.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 81,
+    "type": "photo",
+    "category": "Walls & interiors",
+    "src": "/media/photos/photo-81.jpg",
+    "title": "Walls & interiors"
+  },
+  {
+    "id": 82,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-82.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 83,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-83.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 84,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-84.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 85,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-85.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 86,
+    "type": "photo",
+    "category": "Ceiling designs",
+    "src": "/media/photos/photo-86.jpg",
+    "title": "Ceiling designs"
+  },
+  {
+    "id": 1,
+    "type": "video",
+    "category": "Videos",
+    "src": "/media/videos/clip-01.mp4",
+    "poster": "/media/posters/clip-01.jpg",
+    "title": "Ceiling & interior video 01"
+  },
+  {
+    "id": 2,
+    "type": "video",
+    "category": "Videos",
+    "src": "/media/videos/clip-02.mp4",
+    "poster": "/media/posters/clip-02.jpg",
+    "title": "Ceiling & interior video 02"
+  },
+  {
+    "id": 3,
+    "type": "video",
+    "category": "Videos",
+    "src": "/media/videos/clip-03.mp4",
+    "poster": "/media/posters/clip-03.jpg",
+    "title": "Ceiling & interior video 03"
+  },
+  {
+    "id": 4,
+    "type": "video",
+    "category": "Videos",
+    "src": "/media/videos/clip-04.mp4",
+    "poster": "/media/posters/clip-04.jpg",
+    "title": "Ceiling & interior video 04"
+  },
+  {
+    "id": 5,
+    "type": "video",
+    "category": "Videos",
+    "src": "/media/videos/clip-05.mp4",
+    "poster": "/media/posters/clip-05.jpg",
+    "title": "Ceiling & interior video 05"
+  },
+  {
+    "id": 6,
+    "type": "video",
+    "category": "Videos",
+    "src": "/media/videos/clip-06.mp4",
+    "poster": "/media/posters/clip-06.jpg",
+    "title": "Ceiling & interior video 06"
+  },
+  {
+    "id": 7,
+    "type": "video",
+    "category": "Videos",
+    "src": "/media/videos/clip-07.mp4",
+    "poster": "/media/posters/clip-07.jpg",
+    "title": "Ceiling & interior video 07"
+  },
+  {
+    "id": 8,
+    "type": "video",
+    "category": "Videos",
+    "src": "/media/videos/clip-08.mp4",
+    "poster": "/media/posters/clip-08.jpg",
+    "title": "Ceiling & interior video 08"
+  },
+  {
+    "id": 9,
+    "type": "video",
+    "category": "Videos",
+    "src": "/media/videos/clip-09.mp4",
+    "poster": "/media/posters/clip-09.jpg",
+    "title": "Ceiling & interior video 09"
+  },
+  {
+    "id": 10,
+    "type": "video",
+    "category": "Videos",
+    "src": "/media/videos/clip-10.mp4",
+    "poster": "/media/posters/clip-10.jpg",
+    "title": "Ceiling & interior video 10"
+  },
+  {
+    "id": 11,
+    "type": "video",
+    "category": "Videos",
+    "src": "/media/videos/clip-11.mp4",
+    "poster": "/media/posters/clip-11.jpg",
+    "title": "Ceiling & interior video 11"
+  },
+  {
+    "id": 12,
+    "type": "video",
+    "category": "Videos",
+    "src": "/media/videos/clip-12.mp4",
+    "poster": "/media/posters/clip-12.jpg",
+    "title": "Ceiling & interior video 12"
+  },
+  {
+    "id": 13,
+    "type": "video",
+    "category": "Videos",
+    "src": "/media/videos/clip-13.mp4",
+    "poster": "/media/posters/clip-13.jpg",
+    "title": "Ceiling & interior video 13"
+  },
+  {
+    "id": 14,
+    "type": "video",
+    "category": "Videos",
+    "src": "/media/videos/clip-14.mp4",
+    "poster": "/media/posters/clip-14.jpg",
+    "title": "Ceiling & interior video 14"
+  },
+  {
+    "id": 15,
+    "type": "video",
+    "category": "Videos",
+    "src": "/media/videos/clip-15.mp4",
+    "poster": "/media/posters/clip-15.jpg",
+    "title": "Ceiling & interior video 15"
+  },
+  {
+    "id": 16,
+    "type": "video",
+    "category": "Videos",
+    "src": "/media/videos/clip-16.mp4",
+    "poster": "/media/posters/clip-16.jpg",
+    "title": "Ceiling & interior video 16"
+  },
+  {
+    "id": 17,
+    "type": "video",
+    "category": "Videos",
+    "src": "/media/videos/clip-17.mp4",
+    "poster": "/media/posters/clip-17.jpg",
+    "title": "Ceiling & interior video 17"
+  },
+  {
+    "id": 18,
+    "type": "video",
+    "category": "Videos",
+    "src": "/media/videos/clip-18.mp4",
+    "poster": "/media/posters/clip-18.jpg",
+    "title": "Ceiling & interior video 18"
+  },
+  {
+    "id": 19,
+    "type": "video",
+    "category": "Videos",
+    "src": "/media/videos/clip-19.mp4",
+    "poster": "/media/posters/clip-19.jpg",
+    "title": "Ceiling & interior video 19"
+  }
+]

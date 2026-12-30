@@ -1,0 +1,20 @@
+{
+  "name": "warsi-decoration",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "node src/layout.mjs && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "generate": "node src/layout.mjs",
+    "verify": "node scripts/verify-build.mjs"
+  },
+  "dependencies": {
+    "gsap": "3.15.1",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "vite": "6.4.6"
+  }
+}
