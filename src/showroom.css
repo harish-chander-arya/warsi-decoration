@@ -79,3 +79,17 @@
  .villa .pins button[hidden]{display:none}
  .villa .pins button:before{margin:0;width:8px;height:8px}
 }
+
+.finish-choices{display:grid;gap:8px;margin:8px 0}
+.finish-choices>div{display:flex;flex-wrap:wrap;gap:4px}
+.villa .finish-choices button{font-size:11px;padding:6px 9px;border:1px solid #ffffff40}
+.villa .finish-choices select{font-size:13px;color:#fff;background:#262c23;width:100%;padding:8px}
+.villa .room-photos{display:flex;flex-direction:row;width:100%;float:none}
+.villa .room-photos button{width:50%;height:clamp(60px,9vh,110px);padding:0;cursor:zoom-in}
+.finish-note{font-size:11px;color:#ead2ac;margin:8px 0}
+.finish-note a{text-decoration:underline}
+@media(max-width:900px){
+ .villa.inspecting .villa-shell,.villa-shell{min-height:935px}
+ .villa .room-photos button{height:61px}
+ .room-card .finish-note{margin:5px 0}
+}

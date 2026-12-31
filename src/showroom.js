@@ -1,3 +1,5 @@
+import {designs} from './catalog.js';
+import {services} from './content.js';
 ﻿import {gsap} from 'gsap';
 import {ScrollTrigger} from 'gsap/ScrollTrigger';
 import {rooms} from './rooms.js';
@@ -8,6 +10,7 @@ export function startShowroom(reduced){
  const root=document.querySelector('.villa'),host=root.querySelector('.viewport');
  const panel=root.querySelector('.room-card'),note=root.querySelector('.villa-note');
  const photoView=root.querySelector('.villa-photo'),light=root.querySelector('[data-light]');
+ let surface="ceiling",key;
  let model,mode=0,id=-1,manual=false,cool=false,progress=0,trigger;
  const sticky=matchMedia('(min-height:780px) and (min-width:901px)');
  if(!reduced)root.classList.add('scroll-villa');
@@ -21,22 +24,36 @@ export function startShowroom(reduced){
    root.querySelectorAll('[data-view]').forEach(btn=>btn.setAttribute('aria-pressed',+btn.dataset.view===mode&&!r));
    panel.hidden=!r;
    if(r){
-     const message=encodeURIComponent('Hello Warsi Decoration, I would like to discuss finishes for my '+r.name.toLowerCase()+'.');
+     const current=services.find(s=>s.id===key);
+     const photos=designs[key].filter(n=>n!==current.image);
+     const pair=[photos[r.id%photos.length],photos[(r.id+1)%photos.length]];
+     const message=encodeURIComponent('Hello Warsi Decoration, I would like to discuss '+current.name+' for my '+r.name.toLowerCase()+'.');
      panel.innerHTML=`<button class="villa-back">← Back to Full Bungalow</button>
-       <h3>${r.name}</h3><div class="room-photos">${r.photos.map((n,i)=>`<a href="${photo(n)}" target="_blank" rel="noopener"><img src="${photo(n)}" alt="View ${r.short} finish inspiration ${i+1}"></a>`).join('')}</div>
-       <ul>${r.services.map(text=>'<li>'+text+'</li>').join('')}</ul>
+       <h3>${r.name}</h3>
+       <div class="finish-choices">
+       <div>${['ceiling','wall'].map((v,i)=>`<button data-surface="${v}" aria-pressed="${surface===v}">${i?'Walls & partitions':'Ceiling'}</button>`).join('')}</div>
+       <select aria-label="Preview a finish">${r[surface].map(v=>`<option value="${v}" ${v===key?'selected':''}>${services.find(s=>s.id===v).name}</option>`).join('')}</select></div>
+       <div class="room-photos">${pair.map((n,i)=>`<button data-preview="${pair}" data-index="${i}"><img src="${photo(n)}" alt="View ${current.short} reference ${i+1}"></button>`).join('')}</div>
+       <p class="finish-note">Design inspiration · <a href="/gallery/?filter=${key}#collection">See collection ↗</a></p>
        <a class="room-enquiry" href="https://wa.me/${business.whatsapp}?text=${message}" target="_blank" rel="noopener">Enquire on WhatsApp ↗</a>`;
-     photoView.src=photo(r.photos[0]);
+     photoView.src=photo(pair[0]);
      if(!reduced&&animate)gsap.from(panel.children,{y:9,opacity:0,stagger:.055,duration:.38});
    }else photoView.src=photo(19);
-   model?.show(mode,id,manual?null:progress);
+   model?.show(mode,id,manual?null:progress,r?key:null,!!r&&surface==="ceiling");
  }
  function choose(next){
-   manual=true;id=next;mode=1;update();
+   surface="ceiling";key=rooms[next].ceiling[0];manual=true;id=next;mode=1;update();
  }
+ panel.addEventListener('change',e=>{
+   if(e.target.matches('select')){key=e.target.value;update(false);panel.querySelector('select').focus({preventScroll:true})}
+ },true);
  root.addEventListener('click',e=>{
    const btn=e.target.closest('button');if(!btn)return;
-   if(btn.hasAttribute('data-room'))choose(+btn.dataset.room);
+   if(btn.hasAttribute('data-preview'))return;
+   if(btn.dataset.surface){
+     surface=btn.dataset.surface;key=rooms[id][surface][0];update(false);
+     panel.querySelector('[aria-pressed=true]').focus({preventScroll:true});
+   }else if(btn.hasAttribute('data-room'))choose(+btn.dataset.room);
    else if(btn===light){
      cool=!cool;light.textContent=cool?'Cool light':'Warm light';
      light.setAttribute('aria-pressed',cool);model?.light(cool);

@@ -34,3 +34,23 @@ for(const css of fs.readdirSync(path.join(dist,'assets')).filter(n=>n.endsWith('
  for(const match of source.matchAll(/url\(["']?(\/[^)"']+)["']?\)/g))assert(fs.existsSync(toPath(match[1])),match[1]);
 }
 console.log('PASS 78 images, 19 video files and posters; 5 page routes; local asset references and internal service fragments');
+
+import {rooms} from '../src/rooms.js';
+import {designs,clipsByDesign,inspiration} from '../src/catalog.js';
+import {services,photo} from '../src/content.js';
+const galleryIds=new Set(media.filter(m=>m.type==='photo').map(m=>m.id));
+inspiration.forEach((name,i)=>{
+  assert(fs.existsSync(toPath(photo(101+i))),name);
+  galleryIds.add(101+i);
+});
+for(const [key,items] of Object.entries(designs)){
+  assert(items.length>=3 && items.every(n=>galleryIds.has(n)),key);
+  assert((clipsByDesign[key]||[]).every(id=>media.some(m=>m.type==='video'&&m.id===id)));
+}
+const available=new Set(rooms.flatMap(r=>[...r.ceiling,...r.wall]));
+for(const service of services){
+  assert(available.has(service.id)&&designs[service.id].includes(service.image),service.id);
+  assert(fs.readFileSync(path.join(dist,'gallery/index.html'),'utf8').includes('value="'+service.id+'"'));
+}
+assert.equal(available.size,services.length);
+console.log('PASS',services.length,'services,',rooms.length,'room menus and',inspiration.length,'inspiration images');

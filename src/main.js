@@ -1,3 +1,6 @@
+import './collection.css';
+import {designs,clipsByDesign,inspiration} from './catalog.js';
+import {photo} from './content.js';
 import { startShowroom } from './showroom.js';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -50,21 +53,13 @@ if(!reduce){
   const vc=$('.video-cover img');
   if(vc)gsap.fromTo(vc,{yPercent:-2},{yPercent:-16,ease:'none',scrollTrigger:{trigger:'.video-band',start:'top bottom',end:'bottom top',scrub:.8}});
 }
-const feature=$('#service-feature-image');
-if(feature){
-  let token=0;
-  function changeService(row){
-    if(row.classList.contains('current')) return;
-    $$('.service-row').forEach(r=>r.classList.toggle('current',r===row));
-    const thisToken=++token;
-    const pre=new Image();pre.onload=()=>{
-      if(thisToken!==token)return;
-      feature.src=pre.src; feature.alt=row.dataset.serviceTitle+' design inspiration';
-      $('#service-image-label').textContent=row.dataset.serviceTitle;
-      if(!reduce)gsap.fromTo(feature,{opacity:.55,scale:1.025},{opacity:1,scale:1,duration:.38,ease:'power2.out',overwrite:true});
-    };pre.src=row.dataset.serviceImage;
-  }
-  $$('.service-row').forEach(row=>{row.addEventListener('mouseenter',()=>changeService(row));row.addEventListener('focus',()=>changeService(row));});
+if(!reduce && $('.home-services')){
+  gsap.set('.home-service',{autoAlpha:0,y:26});
+  ScrollTrigger.batch('.home-service',{
+    start:'top 94%',
+    once:true,
+    onEnter:cards=>gsap.to(cards,{autoAlpha:1,y:0,duration:.75,stagger:.1,ease:'power3.out',clearProps:'opacity,visibility,transform'})
+  });
 }
 const dialog=$('#media-dialog');
 const box=$('.dialog-media');
@@ -95,16 +90,20 @@ dialog?.addEventListener('click',e=>{if(e.target===dialog||e.target===box)dialog
 $$('[data-play]').forEach(button=>button.addEventListener('click',()=>{const item=media.find(m=>m.type==='video'&&m.id===Number(button.dataset.play));if(item)openDialog([item]);}));
 const grid=$('#gallery-grid');
 if(grid){
-  const priorities=[8,76,7,13,74,6,54,23,67,25,46,81,9,32,12,14,66,27,79,85];
+  const priorities=[80,64,71,22,76,6,60,27,25,81,14,66,79,85,50,39,28,63,41,17];
+  const concepts=inspiration.map((name,i)=>({type:'photo',id:101+i,src:photo(101+i),title:'Design inspiration · '+name,concept:true,category:[2,3,10,11,16,18].includes(i)?'Ceiling designs':[4,5,14,15,17].includes(i)?'PVC & panels':'Walls & interiors'}));
   const photos=media.filter(x=>x.type==='photo').sort((a,b)=>(priorities.indexOf(a.id)>=0?priorities.indexOf(a.id):100+a.id)-(priorities.indexOf(b.id)>=0?priorities.indexOf(b.id):100+b.id));
+  concepts.forEach((item,i)=>photos.splice(i*5+1,0,item));
   const videos=media.filter(x=>x.type==='video');
   const ordered=[];photos.forEach((ph,i)=>{ordered.push(ph);if(i%4===3&&videos.length>Math.floor(i/4))ordered.push(videos[Math.floor(i/4)])});
   videos.filter(v=>!ordered.includes(v)).forEach(v=>ordered.push(v));
   let filter='All',limit=18,filtered=ordered;
   const controls=$$('.filter'), loadMore=$('#load-more');
+  const service=$('#by-service'),style=$('#by-style');
   function show(append=false){
     if(!append)grid.replaceChildren();
-    filtered=filter==='All'?ordered:ordered.filter(x=>x.category===filter);
+    const key=service.value||style.value;
+    filtered=key?ordered.filter(m=>(m.type==='video'?clipsByDesign:designs)[key]?.includes(m.id)):filter==='All'?ordered:ordered.filter(x=>x.category===filter);
     const displayed=grid.children.length;
     filtered.slice(displayed,limit).forEach((m,i)=>{
       const card=document.createElement('button');card.type='button';card.className='media-card';card.setAttribute('aria-label',m.type==='video'?'Play '+m.title:'View '+m.title+' image '+m.id);
@@ -112,20 +111,36 @@ if(grid){
       card.append(img);
       if(m.type==='video'){const play=document.createElement('span');play.className='media-play';play.textContent='▶';card.append(play)}
       const label=document.createElement('span');label.className='media-label';
-      const text=document.createElement('span');text.textContent=m.type==='video'?'Video '+String(m.id).padStart(2,'0'):m.category;
+      const text=document.createElement('span');text.textContent=m.concept?'Design inspiration':m.type==='video'?'Video '+String(m.id).padStart(2,'0'):m.category;
       const arrow=document.createElement('span');arrow.textContent='↗';arrow.setAttribute('aria-hidden','true');
       label.append(text,arrow);card.append(label);card.addEventListener('click',()=>openDialog(filtered,displayed+i));grid.append(card);
     });
+    if(!reduce) gsap.from(Array.from(grid.children).slice(displayed),{opacity:0,y:15,duration:.42,stagger:.032});
     $('#gallery-count').textContent='Showing '+Math.min(limit,filtered.length)+' of '+filtered.length+' items';
     loadMore.hidden=limit>=filtered.length;
     ScrollTrigger.refresh();
   }
-  function setFilter(value){filter=value;limit=18;controls.forEach(b=>{const active=b.dataset.filter===filter;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});show()}
+  function setFilter(value){service.value=style.value='';filter=value;limit=18;controls.forEach(b=>{const active=b.dataset.filter===filter;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});show()}
   controls.forEach(b=>b.addEventListener('click',()=>setFilter(b.dataset.filter)));
   loadMore.addEventListener('click',()=>{limit+=18;show(true)});
   const requested=new URLSearchParams(location.search).get('filter');
-  setFilter(controls.some(b=>b.dataset.filter===requested)?requested:'All');
+  function selectCollection(select){
+    const value=select.value;
+    if(!value)return setFilter('All');
+    (select===style?service:style).value='';
+    limit=18;filter='All';
+    controls.forEach(btn=>{btn.classList.remove('active');btn.setAttribute('aria-pressed','false')});
+    show();
+  }
+  for(const select of [service,style])select.onchange=()=>selectCollection(select);
+  service.value=requested||'';
+  if(service.value)selectCollection(service);
+  else setFilter(controls.some(b=>b.dataset.filter===requested)?requested:'All');
 }
+document.addEventListener('click',e=>{
+  const preview=e.target.closest('[data-preview]');
+  if(preview)openDialog(preview.dataset.preview.split(',').map(n=>({src:photo(+n),type:'photo',title:+n>=101?'Design inspiration · '+inspiration[n-101]:'Finish reference '+n})),+preview.dataset.index);
+});
 const enquiry=$('#enquiry-form');
 if(enquiry){
   const select=$('#service'), requested=new URLSearchParams(location.search).get('service');

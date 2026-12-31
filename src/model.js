@@ -1,3 +1,4 @@
+import {createFinish} from './finish.js';
 ﻿import * as T from 'three';
 import {gsap} from 'gsap';
 import {rooms} from './rooms.js';
@@ -20,6 +21,7 @@ export function initModel(host,reduced,select,fallback){
  const accent=new T.PointLight(0xffddb0,0,5,1.7);
  scene.add(fill,sun,accent);
  const {units,plot,cap}=buildResidence(scene);
+ const finish=createFinish();
  const pins=[...host.querySelectorAll('.pins button')];
  const canvas=renderer.domElement;
  canvas.setAttribute('aria-label','Bungalow cutaway. Drag horizontally to rotate or use the room buttons.');
@@ -128,14 +130,16 @@ export function initModel(host,reduced,select,fallback){
      sun.color.set(cool?0xd7ebff:0xffedd0);
      accent.color.set(cool?0xbadfff:0xffddb0);invalidate();
    },
-   show(mode,id,progress=null){
+   show(mode,id,progress=null,key=null,ceiling=false){
      view=mode;selected=id;
      renderer.shadowMap.needsUpdate=true;
+     finish.clear();
+     if(id>=0&&key)finish.apply(units[id].unit,rooms[id].width,key,ceiling);
      const r=rooms[id],p=progress??(mode?1:0),single=mode>1;
      accent.intensity=r?3:0;
      if(r)accent.position.set(r.x,r.floor*3.31+2.52,.42);
-     move(r?{x:r.x,y:r.floor*3.31+1.36,z:-r.floor*.36,span:r.width+2.15,tall:7.1,
-       angle:-r.x*.052+.09,pitch:.55,open:1,dim:.24,split:0}:
+     move(r?{x:r.x,y:r.floor*3.31+(ceiling?2.99:1.36),z:-r.floor*.36,span:r.width+2.15,tall:ceiling?8.18:7.1,
+       angle:-r.x*.052+.09,pitch:ceiling?.22:.55,open:1,dim:.24,split:0}:
        {x:0,z:0,y:single?(mode===3?4.45:1.18):3.05+p*.35,
        angle:single?.18:-.52+.82*p,pitch:single?.59:.41-.14*p,
        span:single?21:23,tall:single?10:14,open:clamp((p-.14)*1.6,0,1),
